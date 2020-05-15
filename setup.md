@@ -30,4 +30,6 @@ and
 1. Customize your toolbar in Omnifocus and drag `Process Inbox` to your toolbar.
 1. Put something in your inbox and run the automation.
 
+This gives you the bare minimum to get started, but it's not very interesting until you've provided your own templates. See [Sample Use Cases](samples)
+
 
