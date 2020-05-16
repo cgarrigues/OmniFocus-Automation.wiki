@@ -10,7 +10,7 @@ Based on where the placeholder is in the TaskPaper, Process Inbox can determine 
 
 Conditionals can be set up by putting the «placeholder» inside a `@drop(«placeholder»)` construct with the negation looking like this: `@drop(!«placeholder»)`
 
-either `@defer(«placeholder»)` or `@due(«placeholder»)` will prompt for a date, and you can have a default like this: `@defer(«placeholder»|2w)` to defer 2 weeks. 
+Either `@defer(«placeholder»)` or `@due(«placeholder»)` will prompt for a date, and you can have a default like this: `@defer(«placeholder|2w»)` to defer 2 weeks. A second task that says `@defer(«placeholder»+3d)` will be deferred 3 days later than the first one.
 
 
 1. [Initial Setup](setup)
