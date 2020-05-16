@@ -2,7 +2,7 @@
 
 I have a template for Buying groceries that looks like this:
 
-```
+```taskpaper
 # Buy «Groceries»
 - «Groceries» @tags(Where : Real : In Town : Groceries : Departments : «Department») @project(Household : Shopping)
 #TaskPaper
