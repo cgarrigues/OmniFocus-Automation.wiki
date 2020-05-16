@@ -17,7 +17,7 @@ Note that I've got tags that determine if performing an action gets logged to my
 
 Also, note that I've specified that by default, the book is assumed to be fiction rather than non-fiction.
 
-Finally, I may already have the book. If so, I can mark the book as already read.
+Finally, I may already have the book. If so, I can mark the book as already acquired.
 
 I've also copied the body of this template into one with a different heading:
 
