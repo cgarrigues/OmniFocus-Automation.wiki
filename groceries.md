@@ -1,4 +1,4 @@
-# Buying groceries.
+# Buying groceries
 
 I have a template for Buying groceries that looks like this:
 
