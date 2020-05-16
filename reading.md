@@ -2,7 +2,7 @@
 
 My template for tracking my reading looks like this:
 
-```
+```taskpaper
 # Read «Title»
 - «Title» @tags(no bujo) @task(Self : Recreation : Pleasure Reading : «Category|Fiction») @parallel(false) @autodone(true) 
       - Acquire «Title» @tags(no bujo) @done(«Already have»)
