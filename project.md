@@ -4,7 +4,7 @@ For my day job, I have a complex multi-month template for customer interaction.
 
 The below is a somewhat simplified and sanitized version of my actual template. Sanitized because it describes internal processes for my employer. the actual template is 173 lines long.
 
-```
+```task paper
 # New Customer
 - «Customer» @folder(Work : Customers) @parallel(true) @autodone(true) @tags(Who : System Integrators : «System Integrator», Who : Customers : «Customer»)
 	CUST: https://jira.corp.myemployer.com/browse/«CUST-nnn»
