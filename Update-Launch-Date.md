@@ -1,0 +1,1 @@
+The Update Launch Date automation finds the launch date in a Project that was created using [Complex Project Template](project) and updates the launch date as well as two other related dates in the project.
