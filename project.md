@@ -112,4 +112,7 @@ The below is a somewhat simplified and sanitized version of my actual template. 
 #TaskPaper
 ```
 
+
 Items that may be worth noticing are the use of `@dropped(!«Has Business Intelligence»)` and the setting of a default for `«Target Launch Date|6m»` 6 months out and then the reference to that date to do some preparation work 2 weeks in advance in `Schedule Pre-Launch Call for «Customer»`.
+
+I have also [written an automation](Update-Launch-Date) that looks at a project created with this Template and updates the launch date and dependent dates. 
