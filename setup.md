@@ -1,6 +1,6 @@
 # Initial Setup
 
-To use this automation you will need to be using [OmniFocus](https://www.omnigroup.com/omnifocus/) version 3.8 or later. At this writing, 3.8 is available as a test build for either Mac or iOS.
+To use this automation you will need to be using [OmniFocus](https://www.omnigroup.com/omnifocus/) version 3.8 or later.
 
 I wrote it for use on the Mac, but I believe it should also work on iOS. If it doesn't, pull requests are accepted.
 
