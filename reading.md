@@ -28,6 +28,7 @@ I've also copied the body of this template into one with a different heading:
       - Acquire «Title» @tags(no bujo) @done(«Already have»)
       - Start Reading «Title» @tags(bujo)
       - Finish Reading «Title» @tags(bujo)
+#TaskPaper
 ```
 
 This is because when Morning Edition interviews authors, the subject of the interview fits that format, so if I'm listening to [NPR One](https://one.npr.org) on my phone in the car and hear an interesting interview, I can simply share to Omnifocus and Process Inbox will recognize this as something to read. The link to the NPR story is included in the body of the main task. Similar matches can be set up for other sources of reading material.
