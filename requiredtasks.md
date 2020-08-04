@@ -1,3 +1,5 @@
+# Required Tasks For My Day Job
+
 For my day job, I periodically receive emails of required actions or training. I send them to OmniFocus from Airmail and then the following templates pick them up:
 
 ```taskpaper
