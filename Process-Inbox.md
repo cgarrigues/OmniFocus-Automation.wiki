@@ -14,7 +14,7 @@ Either `@defer(«placeholder»)` or `@due(«placeholder»)` will prompt for a da
 
 The Bear notes have a header with the name of the Template and are tagged with **#TaskPaper** and sometimes **#TaskPaper/MustMatch**. The template name may have placeholders in it. If so, the template is only offered if the task matches the name. The template with a **#TaskPaper/MustMatch** tag is also only offered if it matches.
 
-An expanded task may be saved back to Bear with the **#TaskPaper/MustMatch** added to save from re-entering tasks that recur frequently.
+An expanded task may be saved back to Bear with the **#TaskPaper/MustMatch** tag added to save from re-entering tasks that recur frequently.
 
 If there are no placeholders to expand, the template is applied without prompting.
 
