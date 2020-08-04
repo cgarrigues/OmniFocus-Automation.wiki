@@ -23,3 +23,4 @@ If there are no placeholders to expand, the template is applied without promptin
 	1. [Groceries](groceries)
 	2. [Reading](reading)
 	3. [Complex Project Template](project)
+        4. [Required tasks for my Day job](requiredtasks)
